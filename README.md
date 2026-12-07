@@ -11,7 +11,7 @@ Alle Dateien: [Releases](https://github.com/arareal/lenni-releases/releases/late
 | System | Datei |
 | --- | --- |
 | Windows, Installer | `Lenni-Setup-<Version>.exe` |
-| Windows, ohne Installation | `Lenni-0.2.1.exe` (portable) |
+| Windows, ohne Installation | `Lenni-<Version>.exe` (portable) |
 | Windows, Microsoft Store (Entwurf, nicht eingereicht) | `Lenni-<Version>-windows-x64.appx` |
 | Mac, Intel und Apple Silicon | `Lenni-<Version>-universal.dmg` |
 | Linux, AppImage | `Lenni-<Version>.AppImage` |
